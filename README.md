@@ -78,16 +78,6 @@ python -m unittest discover -s tests
 
 The pattern contains original MIT code only; the upstream tool keeps its own license and is not bundled here.
 
-## Contributing
-
-A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
-
-## More from this series
-
-- [theharvester-cookbook](https://github.com/ZQM-Computing/theharvester-cookbook) — Passive reconnaissance: domains, emails, and hosts from public sources
-- [spiderfoot-cookbook](https://github.com/ZQM-Computing/spiderfoot-cookbook) — Passive OSINT automation as a service
-- [shodan-cookbook](https://github.com/ZQM-Computing/shodan-cookbook) — Internet-device search from the command line
-
 ## Validation
 
 The repository's documented offline standard-library test path checks the bundled JSON-line transformation and serialization; the offline pattern does not launch Amass. The README's fleet installation and passive enumeration observations are not a current runtime test of this repository. Live-tool behavior, source coverage, graph output, and the exact Amass v5.1.1 invocation remain outside the verified offline path. Keep the passive-only boundary explicit.
@@ -114,9 +104,19 @@ Use passive collection only within an owned or explicitly authorized scope. Keep
 - **Permitted web extraction:** [Scrapy cookbook](https://github.com/ZQM-Computing/scrapy-cookbook) covers robots-respecting site scraping, a distinct collection workflow.
 - **Documentation relationship:** [geospatial-cookbooks](https://github.com/ZQM-Computing/geospatial-cookbooks) indexes the series.
 
+## More from this series
+
+- [theharvester-cookbook](https://github.com/ZQM-Computing/theharvester-cookbook) — Passive reconnaissance: domains, emails, and hosts from public sources
+- [spiderfoot-cookbook](https://github.com/ZQM-Computing/spiderfoot-cookbook) — Passive OSINT automation as a service
+- [shodan-cookbook](https://github.com/ZQM-Computing/shodan-cookbook) — Internet-device search from the command line
+
 ## Maintenance
 
 Maintained independently by ZQM Computing. The documented fleet version is Amass v5.1.1, installed from a size-verified tarball. The offline fixture/test path does not require the upstream binary. Recheck the exact version, passive source configuration, and authorized domain scope before adding or running live patterns.
+
+## Contributing
+
+A contributing guide lands with the first pattern pass. Report security issues to <zqmcomputing@gmail.com> — please do not open a public issue for those.
 
 ## License
 
