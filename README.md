@@ -48,7 +48,7 @@ python -m unittest discover -s tests
 
 Expected result: the offline fixture is parsed and emitted as a normalized JSON record. No credentials, network calls, or Amass binary are required. This does not run enumeration or contact any domain/infrastructure. The documented passive demo against zqmlabs.com is historical context only; its output contained the apex FQDN only and is not the offline fixture's result.
 
-## Patterns
+## Examples / Patterns
 
 One offline pattern is runnable now. It uses bundled fixture data; no credentials, network calls, or upstream binaries are required.
 
